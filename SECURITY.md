@@ -21,6 +21,10 @@ Please report security concerns privately through Telegram:
 
 https://t.me/damo886688
 
+Alternate Telegram contact:
+
+https://t.me/gongying8866
+
 Include:
 
 - A short description
