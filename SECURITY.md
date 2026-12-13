@@ -1,5 +1,7 @@
 # Security Policy
 
+**Language:** [English](SECURITY.md) | [简体中文](SECURITY.zh-CN.md)
+
 ## Do not publish secrets
 
 Never open an issue or pull request containing:

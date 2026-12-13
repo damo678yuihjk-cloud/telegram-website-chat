@@ -1,5 +1,7 @@
 # Telegram Bot Setup
 
+**Language:** [English](telegram-bot.md) | [简体中文](telegram-bot.zh-CN.md)
+
 Telegram support connects customer conversations with a shared agent workspace.
 
 ## 1. Create a bot

@@ -1,63 +1,35 @@
 # Telegram + Website Chat
 
-A public showcase and integration guide for a multilingual customer support workspace that combines website chat and Telegram customer messages.
+**Language / 语言：** [English](README.en.md) | [简体中文](README.zh-CN.md)
 
 ![Universal Customer Service](https://www.vungurud.com/wankefu-icon-2000-content-large.png)
 
-## What it demonstrates
+## English
 
-- Website chat widget installation
-- Telegram customer support integration
-- Website and Telegram conversations in one agent workspace
-- Real-time multilingual translation
-- Visitor context such as IP, location, device, OS, and custom metadata
-- Browser-based agent workspace and PWA access
-- Private deployment planning notes
+A public showcase and integration guide for a multilingual customer support workspace that combines website chat and Telegram customer messages.
+
+- [English README](README.en.md)
+- [Quick start](docs/quickstart.md)
+- [Telegram bot setup](docs/telegram-bot.md)
+- [Private deployment planning](docs/private-deployment.md)
+
+## 简体中文
+
+一个面向多语言客服场景的公开展示与接入说明仓库，说明如何把网站访客咨询和 Telegram 客户消息接入同一个客服工作台。
+
+- [中文 README](README.zh-CN.md)
+- [快速接入](docs/quickstart.zh-CN.md)
+- [Telegram Bot 配置](docs/telegram-bot.zh-CN.md)
+- [私有化部署说明](docs/private-deployment.zh-CN.md)
 
 ## Live links
 
 - Website: https://www.vungurud.com/
 - English website: https://www.vungurud.com/en/
 - Live demo: https://www.vungurud.com/demo
-- Multilingual chat: https://www.vungurud.com/features/multilingual-live-chat/
-- Telegram support: https://www.vungurud.com/integrations/telegram/
-- Private deployment: https://www.vungurud.com/solutions/private-deployment/
-
-## Documentation
-
-- [Quick start](docs/quickstart.md)
-- [Telegram bot setup](docs/telegram-bot.md)
-- [Private deployment planning](docs/private-deployment.md)
-- [Widget example](examples/widget-demo.html)
-- [Security policy](SECURITY.md)
-- [Contributing](CONTRIBUTING.md)
-
-## High-level flow
-
-```text
-Website visitor
-      │
-      ▼
-Website chat widget ─────┐
-                         ├──► Shared support workspace ──► Agents
-Telegram customer ───────┘
-                         │
-                         ▼
-              Translation and visitor context
-```
+- Telegram: https://t.me/damo886688
 
 ## Repository scope
 
-This repository contains documentation, integration examples, public product information, and deployment planning notes.
-
-The production application source code, server configuration, credentials, customer data, signing keys, and private deployment packages are not published here.
-
-## Topics
-
-`live-chat` `customer-support` `telegram-bot` `multilingual` `website-chat` `self-hosted`
-
-## Contact
-
-- Telegram: https://t.me/damo886688
-- Website: https://www.vungurud.com/
+This repository contains public documentation and integration examples only. Production source code, credentials, customer data, server configuration, signing keys, and private deployment packages are not published here.
 

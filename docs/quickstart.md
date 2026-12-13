@@ -1,5 +1,7 @@
 # Quick Start
 
+**Language:** [English](quickstart.md) | [简体中文](quickstart.zh-CN.md)
+
 This guide describes the public integration flow for a website chat and Telegram support workspace.
 
 ## 1. Create a support space

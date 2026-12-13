@@ -1,5 +1,7 @@
 # Contributing
 
+**Language:** [English](CONTRIBUTING.md) | [简体中文](CONTRIBUTING.zh-CN.md)
+
 Documentation corrections and integration suggestions are welcome.
 
 ## Before opening an issue

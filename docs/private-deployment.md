@@ -1,5 +1,7 @@
 # Private Deployment Planning
 
+**Language:** [English](private-deployment.md) | [简体中文](private-deployment.zh-CN.md)
+
 Private deployment is intended for teams that need control over domains, databases, media storage, and security settings.
 
 ## Planning checklist
