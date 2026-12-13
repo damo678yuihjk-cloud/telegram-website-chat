@@ -28,7 +28,6 @@ A public showcase and integration guide for a multilingual customer support work
 - English website: https://www.vungurud.com/en/
 - Live demo: https://www.vungurud.com/demo
 - Telegram: https://t.me/damo886688
-- Telegram: https://t.me/gongying8866
 
 ## Repository scope
 

@@ -21,10 +21,6 @@
 
 https://t.me/damo886688
 
-备用 Telegram 联系方式：
-
-https://t.me/gongying8866
-
 请提供：
 
 - 简短描述

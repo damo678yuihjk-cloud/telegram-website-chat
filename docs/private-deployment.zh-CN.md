@@ -38,5 +38,3 @@ https://www.vungurud.com/solutions/private-deployment/
 
 https://t.me/damo886688
 
-https://t.me/gongying8866
-

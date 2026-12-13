@@ -57,6 +57,5 @@ The production application source code, server configuration, credentials, custo
 ## Contact
 
 - Telegram: https://t.me/damo886688
-- Telegram: https://t.me/gongying8866
 - Website: https://www.vungurud.com/
 
